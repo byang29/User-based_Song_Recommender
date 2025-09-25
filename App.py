@@ -127,13 +127,13 @@ st.markdown(
 if 'show_recs' not in st.session_state:
     st.session_state.show_recs = False
 
-projection_100 = np.load(files['projection_dir'])
+st.session_state.projection = np.load(files['projection_dir'])
 #webpage start
 
 st.set_page_config(page_title='User-powered Song Recommender', initial_sidebar_state='auto')
 
 st.title('User-Powered Song Recommender')
-st.write('Below is a project which incorporates 150k+ user playlists' )
+st.write('Below is a project which incorporates 150k+ user playlists. Confused? Look at the **About** page.' )
 
 st.session_state.nn_model = model_100_400
 
